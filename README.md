@@ -1,10 +1,6 @@
 ## Prüfungsaufgabe 1: Recomender Systems
 ## Starten der Umgebung
-Das Notebook kann per mybinder (https://mybinder.org/) geöffnet werden.
-Folgende Daten müssen in die Felder eingetragen werden:
-* Github Repo: https://github.com/simon1805/Recomender-Systems.git
-* Git ref: main
-* File to open: index.ipynb 
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/simon1805/Recomender-Systems/main?filepath=index.ipynb)
 ## Dokumentation
 - Ziel ist es ein Empfehlungssystem zu erstellen. Es sollen in dem Fall Filme empfohlen werden, die möglichst ähnlich zu einem bestimmten Film sind
 - Dazu folgt zuerst eine "Explorative Daten Analyse"
